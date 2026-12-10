@@ -95,7 +95,7 @@ location / {
 }
 ```
 
-仓库内已附 `nginx.conf`，可直接 `include`。
+仓库内已附 `nginx.conf`（含伪静态与 `config/`、`runtime/`、`ZrWeb/` 目录访问拦截），可直接 `include` 到 `server {}` 内。
 
 **Apache**（仓库根目录已附 `.htaccess`，确保 `AllowOverride All` 即可生效）
 
