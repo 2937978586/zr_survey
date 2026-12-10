@@ -1,0 +1,19 @@
+# ZrSurvey · 孜然定制问卷调查系统
+# Apache 伪静态规则（需开启 mod_rewrite 且 AllowOverride All）
+# Copyright (c) 2023-2026 孜然 (Cumin) · MIT License
+
+<IfModule mod_rewrite.c>
+    Options +FollowSymlinks -Multiviews
+    RewriteEngine On
+
+    # 框架、配置、运行目录禁止直接访问
+    RewriteRule ^(config|runtime|ZrWeb)/ - [F,L]
+
+    # 伪静态：文件/目录不存在时交给入口
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^(.*)$ index.php?/$1 [QSA,PT,L]
+</IfModule>
+
+# 默认首页
+DirectoryIndex index.php

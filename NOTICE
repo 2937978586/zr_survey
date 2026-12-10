@@ -1,0 +1,30 @@
+# 第三方组件与素材声明
+
+本项目（孜然定制问卷调查系统 / ZrSurvey）自身代码以 MIT 协议发布，
+版权归 **孜然 (Cumin)** 所有。项目内包含或引用了以下第三方组件，
+它们分别遵循各自的开源协议，版权归各自作者所有：
+
+| 组件 | 位置 | 协议 | 版权 |
+|---|---|---|---|
+| layui | `public/common/libs/layui/` | MIT | 贤心 (sentsin) |
+| jQuery 3.2.1 | `app/index/js/jquery-3.2.1.min.js` | MIT | JS Foundation / jQuery contributors |
+| Bootstrap 4 | `app/index/js/bootstrap.bundle.min.js`, `public/install/css/bootstrap.min.css` | MIT | The Bootstrap Authors |
+| BootstrapValidator | `app/index/js/validator.js` | MIT | Cina Saffary |
+| Font Awesome 4.7.0 | CDN 引入 | SIL OFL 1.1 / MIT | Fonticons, Inc. |
+| zTree | `public/common/module/zTree/` | MIT | 张代浩 |
+| intro.js | `public/common/module/introJs/` | MIT | Afshin Mehrabani |
+| Animate.css / Owl Carousel / Fancybox / Modernizr / Popper.js 等 | `app/index/js/`, `app/index/css/` | 各自许可证 | 各原作者 |
+| 前端模板（AntsSurvey 风格） | `app/index/` | 已随本模板分发 | 原模板作者 |
+| 后台 UI 框架（Pear Admin Layui 衍生模块） | `public/common/module/` | MIT / Apache-2.0 | Pear Admin 及原作者 |
+
+> 说明：`app/index/img/` 下的插图、`uploads/app/` 下的默认 Logo 与图标
+> 为演示素材，随示例代码一同提供。若用于正式项目，请替换为自己拥有
+> 使用权的素材。
+
+与 Pollfish、Bitlabs 的对接仅调用其公开的 Web SDK / iframe 接口，
+不包含、也不分发任何第三方 SDK 源码。使用前需自行注册对应平台的
+发布者账号并遵守其服务条款。
+
+---
+
+Copyright (c) 2023-2026 孜然 (Cumin)

@@ -1,0 +1,25 @@
+# ---- 系统与编辑器 ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+*.swp
+*~
+
+# ---- 本地配置与凭据 ----
+config/database.php
+.env
+*.key
+*.pem
+
+# ---- 运行时产物 ----
+runtime/*
+!runtime/.gitkeep
+app/install/install.lock
+*.log
+*.bak
+
+# ---- 上传目录保留默认素材 ----
+!uploads/app/logo.png
+!uploads/app/favicon.ico
